@@ -1,0 +1,208 @@
+{
+  "schema": "clawhunt-4625-art-preflight-independent-v1",
+  "review_id": "ART-PREFLIGHT-r14",
+  "reviewer": "builder-relief, independent Art Director (read-only; not r14 producer)",
+  "reviewed_utc": "2026-12-17T16:39:31.222Z",
+  "candidate_context": "r14 diagnostic trial only; Lead-reported candidate hash prefix c4e570…; candidate blend not independently re-hashed, not frozen. Lead reports real BVH probe failures (A left free open palm through battery; A/B upper-arm overlap); those geometry findings are Lead-reported and not re-measured here.",
+  "evidence": {
+    "directory": "artifacts/r14_trial_frames",
+    "render_log": "artifacts/r14_trial_frames/trial_render_log.json",
+    "individual_stills_reviewed": 24,
+    "format": "24 individual 640x360 RGB PNGs from trial_render_log; enlarged review-only crops inspected for selecting detail, then removed",
+    "sampled_frames": [
+      "f001",
+      "f032",
+      "f069",
+      "f118",
+      "f134",
+      "f174",
+      "f231",
+      "f240",
+      "f241",
+      "f288",
+      "f326",
+      "f354",
+      "f384",
+      "f424",
+      "f446",
+      "f480",
+      "f481",
+      "f512",
+      "f550",
+      "f568",
+      "f580",
+      "f600",
+      "f652",
+      "f720"
+    ],
+    "not_assessed": [
+      "continuous motion, timing and editing rhythm between sampled stills",
+      "audio and mix",
+      "candidate geometry/hygiene/freeze status"
+    ],
+    "method": "Independent visual read-only review against a portfolio-ready short-film standard. No Blender run. No deliverable modified."
+  },
+  "verdict": {
+    "art_gate_passed": false,
+    "status": "NOT_PASSED_ART_PREFLIGHT",
+    "blockers": 2,
+    "majors": 4,
+    "minors": 0,
+    "disposition": "不通过；不是0B0M0m；不建议据此冻结、送审或宣称portfolio-ready。r14是最终有界艺术验证时，应按root规则如实止步，不把安慰性继续微调当进展。"
+  },
+  "improvements_acknowledged": [
+    "S02 f354有实质进步：爆发从‘电池默默漂起’变为明亮的暖白/橙粉闪光、电池斜向脱出、人物手臂外张，事件性明显强于r12/r13。",
+    "S02 f241→f288→f326可见橙A持握→蓝B双手在电池两侧→B低头查看；青蓝手套握持轮廓比之前清楚。",
+    "S02 f446 C双臂伸向并抓住电池后铜端，紫色双套位于把手上，比r12蜷缩胸前更有追赶/接住意图。",
+    "S01语义改名A_solo_present、收紧虚假shared hold叙述方向正确；绿色终场光色仍是全片最强资产。"
+  ],
+  "original_p0_status": [
+    {
+      "id": "P0-1",
+      "request": "电池不再像A胸甲",
+      "status": "NOT_CLOSED_MAJOR",
+      "evidence": [
+        "f118",
+        "f134",
+        "f174",
+        "f231",
+        "f240"
+      ],
+      "finding": "电池右移后有改善，但仍覆盖A胸腹右半大块并紧贴橙肩/躯干轮廓；远距下仍像胸挂装置或抱在胸口的箱包。至少一只橙手套清楚；两手与外轮廓没有被分别读出。"
+    },
+    {
+      "id": "P0-2",
+      "request": "删假shared_hold或做真正交接",
+      "status": "NOT_CLOSED_MAJOR",
+      "evidence": [
+        "f231",
+        "f240",
+        "f241",
+        "f288"
+      ],
+      "finding": "改标签不等于改观感。f231/f240左侧把手仍是橙袖口握拳，右侧又是浅青/灰条纹弯曲手指并与B右臂轮廓相接；整体仍读成双持/借力，而非A单手solo+清楚张开导视掌。B身体其余仍近似休息垂手。f241仍A双持，f288才明确B双青手套持，真正双方同框交接时差在抽样中不成立。"
+    },
+    {
+      "id": "P0-3",
+      "request": "清楚爆发/反推/警报光",
+      "status": "PARTIALLY_ADDRESSED_MAJOR",
+      "evidence": [
+        "f326",
+        "f354",
+        "f384"
+      ],
+      "finding": "f354闪光、斜飞电池和张臂明显进步；但仍是柔和粉白/桃色光斑，部分被大电池遮住并与满天圆形白色尘粒/面罩高光混在一起，缺少一眼读清的粗电弧/放射轮廓或烟环；环境仍偏粉彩而非危险暗红。B眼睁大但嘴部仍小、震惊强度有限。f384 C反而缩肩抱臂、电池像压在头盔顶端，没有清楚撑地戒备。"
+    },
+    {
+      "id": "P0-4",
+      "request": "S03英雄动作+独立锁止读点+绿色收尾",
+      "status": "NOT_CLOSED_BLOCKER",
+      "evidence": [
+        "f481",
+        "f512",
+        "f550",
+        "f568",
+        "f580",
+        "f600",
+        "f652",
+        "f720"
+      ],
+      "finding": "C几乎从开场已贴坞蜷身；f481→550→568仅小幅位移，缺清晰接住→调准→回拉蓄力→蹬送的反差；f580电池藏入槽内、手形/指示环变化不抢眼，锁止读点弱；终场仍是并排正面列队。"
+    }
+  ],
+  "findings": {
+    "blockers": [
+      {
+        "id": "ART-R14-B01",
+        "title": "角色躯干与骨盆在画面上断开，像解体玩偶",
+        "evidence_frames": [
+          "f354",
+          "f481",
+          "f550",
+          "f568",
+          "f580",
+          "f600",
+          "f652",
+          "f720"
+        ],
+        "observation": "f354极为清楚：A、B、C三人的头盔/胸腔/双臂形成悬浮上身，腰带以下骨盆双腿另成一段，中间直接露出背景暗带；并非普通腰线阴影。S03几乎全程延续，C总是上身伸手、臀腿缩成另一团；连f720绿色释然的三人仍全部有可见胸-髋空缝。",
+        "why_blocker": "这是全片主角的形体完整性崩塌，不是局部小瑕疵；任何调色、加火花或镜头微调都无法补救，观众会先读到身体被截断/恐怖娃娃，无法进入角色表演。",
+        "root_cause": "现有夸张躯干俯仰/根位移与分段盔甲外形缺少连续可见的腰腹连接，胸壳与骨盆壳的间隙被全身景别和动作幅度直接曝光。",
+        "minimal_bounded_fix": "所有姿态先保证胸腹/侧腰至少一段连续实体轮廓与骨盆重叠：加随躯干形变的深色柔性腰腹芯/连接裙片，或收回极端俯仰并把躯干-骨盆刚性关系收敛到不露缝。此为基础形体积修复，无法保证在最后一轮微调内完成。"
+      },
+      {
+        "id": "ART-R14-B02",
+        "title": "S03英雄动作仍不成戏，锁止与收尾未形成可读弧线",
+        "evidence_frames": [
+          "f481",
+          "f512",
+          "f550",
+          "f568",
+          "f580",
+          "f600",
+          "f652",
+          "f720"
+        ],
+        "observation": "C从f481开场就像蜷膝侧身贴在槽口，f550反向预备与f568推送主要只是细小倾角和手脚移动，在静帧上看不出明显回拉距离/蓄力压缩/蹬伸；电池多数时刻紧贴或已进入槽内。f580无醒目的锁止新状态。A/B在中央和左侧保持近乎相同的大幅垂手站姿贯穿三百多帧，抢走重心；C被压在右侧小区域，终场又贴到B身边，三人轮廓重新撞在一起。",
+        "why_blocker": "第三幕承担题眼英雄动作与绿色释放，却仍像旁观者自动送件、道具藏进槽即结束；即使修好腰缝，这个叙事表演仍达不到portfolio-ready。",
+        "root_cause": "动作幅度被保守姿势增量限制，构图未真正把C与槽口之间的空间作为主角舞台，锁止/释然没有独立可见的姿势和状态断点。",
+        "minimal_bounded_fix": "若未来另开新方向：先只做C关键姿势剪影草图，确保接住处离槽明显、蓄力向后拉开、蹬送体轴成强斜线、锁止标志在低清也抢眼；A/B缩小或后退但不全部静态。此轮不再加补丁。"
+      }
+    ],
+    "majors": [
+      {
+        "id": "ART-R14-M01",
+        "title": "S01过远致敬玩偶陈列，面部表演不可读",
+        "evidence_frames": [
+          "f001",
+          "f032",
+          "f069",
+          "f118",
+          "f134",
+          "f174",
+          "f231",
+          "f240"
+        ],
+        "finding": "S01多数关键帧人物只占画面高度约四成且集中在中下部，上方大片暗顶棚/对称管线和走廊透视抢中心。f069看手套、f134受惊、f174稳住的表情差别在640x360全幅几乎读不到，构图像微缩模型展示而非角色抉心。",
+        "minimal_bounded_fix": "同rig下把S01相机明显推进并略低/偏侧，让A道具与眼情占画面主位，顶棚退为边缘引导；不要另建场景。"
+      },
+      {
+        "id": "ART-R14-M02",
+        "title": "电池与A躯干仍融合，交接所有权观感含混",
+        "evidence_frames": [
+          "f118",
+          "f134",
+          "f174",
+          "f231",
+          "f240",
+          "f241"
+        ],
+        "finding": "相对r12有右移，但f118–174电池仍覆盖A胸腹大半、贴在肩胸上；f231/f240改叫solo present，画面左右把手仍各像被手包住，浅青灰手指与B前臂层次难分，不能读成明确的A单手独立持握+B空掌待接。",
+        "minimal_bounded_fix": "电池整体移到A轮廓外侧，需在胸壳与道具间留可见空隙或至少只遮外缘；持握手握紧、导视手真正平掌伸开并离开道具轮廓。若一轮做不稳就删掉该共享节拍，改成明确单人持握切至明确B双持，不靠文字命名。"
+      },
+      {
+        "id": "ART-R14-M03",
+        "title": "爆发/警戒读感仍偏粉彩软糖，力量与危险层级不足",
+        "evidence_frames": [
+          "f326",
+          "f354",
+          "f384"
+        ],
+        "finding": "f354确有亮闪与动态，是r14最大进步；但光斑中心部分被电池挡住，桃粉/白亮部与密集圆形尘粒、面罩高光竞争，粗电弧/锐利放射/烟环不够形成图形化事件；环境泛亮偏桃色而非压暗的危险警报。f384 C缩肩抱着自己、电池像压在盔顶上，眼神不够清楚锁定，缺戒备/蓄势。",
+        "minimal_bounded_fix": "爆发改用高对比粗轮廓白热芯+橙黄粗弧/尖片，离开电池遮挡；短暂压暗环境并只让红/琥珀闪光照脸，减少高亮区圆形白尘干扰。优先一笔把f354主体和f384姿态剪影做成立，不再全域加光。"
+      },
+      {
+        "id": "ART-R14-M04",
+        "title": "绿色释然仍缺独立人物表演与干净终场构图",
+        "evidence_frames": [
+          "f652",
+          "f720"
+        ],
+        "finding": "薄荷绿确实更亮、更有回报感；但人物仍悬浮正面均排，腰断使释然读成解体半身。A/B/C脸与手脚差异有限，C靠到B身后/旁造成轮廓重叠，缺三人各自放松的节奏与互看关系。",
+        "minimal_bounded_fix": "先修腰连接；终场用三种清楚不同的放松剪影和视线关系并错开三人屏幕位置。保留当前绿色照明方向，不必重做走廊。"
+      }
+    ],
+    "minors": []
+  },
+  "hard_stop_recommendation": "维持二值结论：不通过。r14已证明团队能加可见爆发、手部动作与色光，但新暴露的全身腰断是基础美术/rig形体阻断，S03仍不达标；最后一轮有界验证应在此诚实止步，不建议继续无限逐帧微调或把诊断静帧包装成通过。"
+}
